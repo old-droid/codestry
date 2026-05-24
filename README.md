@@ -9,7 +9,7 @@ go build -o codestry .
 ./codestry
 ```
 
-Press `p` to open the palette and type a number to add a block. Press `i` for inspector mode, then `↑↓` to select a block and `Enter` to edit its parameters. Press `r` to run.
+Press `p` to open the palette and type a number to add a block. Press `i` for inspector mode, then `↑↓` to select a block and `Enter` to edit its parameters. 
 
 ---
 
@@ -24,7 +24,6 @@ Press `p` to open the palette and type a number to add a block. Press `i` for in
 | `p` | Toggle block palette |
 | `0`-`9` | Type a palette number to add a block (when palette is open) |
 | `d` | Delete selected block |
-| `s` | Stop execution |
 | `R` | Reset program state |
 | `e` | Export current program as Go source code |
 | `g` | Import Go source file (`.go` → blocks) |
@@ -222,12 +221,9 @@ Press `e` to view the Go code generated from your blocks. The code is displayed 
 ---
 
 ## Execution
-
-1. Press **`Enter`** to start the program. Execution begins from all hat blocks (e.g. `when program starts`).
-2. While running, press **`Enter`** again to single-step through blocks.
-3. Press **`s`** to stop execution.
-4. Press **`R`** (Shift+R) to reset the program state (clears variables and console).
-5. Use **`+`** / **`-`** to adjust execution speed (1=slow, 10=fast).
+.
+1. Press **`R`** (Shift+R) to reset the program state (clears variables and console).
+2. Use **`+`** / **`-`** to adjust execution speed (1=slow, 10=fast).
 
 Output appears in the **Console** panel at the bottom of the screen.
 
