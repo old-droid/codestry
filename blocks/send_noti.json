@@ -1,0 +1,8 @@
+{
+  "type": "send_noti",
+  "label": "Send notification [title] [body]",
+  "params": [
+    {"name": "title", "type": "string"},
+    {"name": "body", "type": "string"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "double_it",
+  "label": "double [num]",
+  "params": [
+    {"name": "num", "type": "number", "default": 1}
+  ],
+  "shape": "reporter"
+}

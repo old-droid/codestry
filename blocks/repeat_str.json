@@ -1,0 +1,9 @@
+{
+  "type": "repeat_str",
+  "label": "repeat [text] [count] times",
+  "params": [
+    {"name": "text", "type": "string", "default": "hello"},
+    {"name": "count", "type": "number", "default": 3}
+  ],
+  "shape": "reporter"
+}

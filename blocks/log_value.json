@@ -1,0 +1,8 @@
+{
+  "type": "log_value",
+  "label": "log [value] as [level]",
+  "params": [
+    {"name": "value", "type": "string", "default": "hello"},
+    {"name": "level", "type": "string", "default": "info"}
+  ]
+}

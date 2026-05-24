@@ -1,0 +1,5 @@
+/codestry
+codestry_out/
+*.test
+*.out
+*.exe
